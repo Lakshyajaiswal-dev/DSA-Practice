@@ -3,7 +3,7 @@ class Solution {
         StringBuilder sb = new StringBuilder();
 
         for (int i = 0; i < words.length; i++) {
-            sb.append(words[i]);
+            sb.append(words[i]); // 'word' ki jagah 'words[i]'
 
             if (sb.toString().equals(s)) {
                 return true;
